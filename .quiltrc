@@ -26,6 +26,9 @@ __setup_submodule_pc() (
   SUBMODULE_ROOT=$(git rev-parse --show-toplevel)
   SUBMODULE_DIR=$(realpath --canonicalize-existing --relative-to="${GIT_ROOT}" "${SUBMODULE_ROOT}")
 
+  PATCHES_DIR="${GIT_ROOT}/.patches/${SUBMODULE_DIR}"
+  PATCHES_DIR=$(realpath --canonicalize-existing --relative-to="${SUBMODULE_ROOT}" "${PATCHES_DIR}")
+
   # Exclude .pc from the worktree.
   GIT_EXCLUDE="$(git rev-parse --git-dir)/info/exclude"
   sed -i -E '/^\.pc\/?$/ q; $ a .pc/' "${GIT_EXCLUDE}"
@@ -33,7 +36,7 @@ __setup_submodule_pc() (
   # Enforce $QUILT_PC with expected values.
   QUILT_PC="${SUBMODULE_ROOT}/.pc"
   mkdir -p "${QUILT_PC}" 1>&2
-  printf '../.patches/%s\n' "${SUBMODULE_DIR}" > "${QUILT_PC}/.quilt_patches"
+  printf '%s\n' "${PATCHES_DIR}" > "${QUILT_PC}/.quilt_patches"
   printf '.series\n' > "${QUILT_PC}/.quilt_series"
   printf '2\n' > "${QUILT_PC}/.version"
 
@@ -42,10 +45,7 @@ __setup_submodule_pc() (
 )
 
 ## See /etc/quilt.quiltrc
-# shellcheck disable=SC2310
-if ! QUILT_PC=$(__setup_submodule_pc); then
-  exit 1
-fi
+QUILT_PC=$(__setup_submodule_pc)
 export QUILT_PC
 
 # Options passed to GNU diff when generating patches.
