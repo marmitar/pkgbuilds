@@ -3,25 +3,10 @@ Date: Wed, 03 Jun 2026 23:28:40 -0300
 Last-Update: 2026-11-02
 Description: Update chezmoi to the latest version
 ---
- .SRCINFO   |    2 +-
  .gitignore |   11 +++++++++++
  PKGBUILD   |   16 +++++++++++-----
- REUSE.toml |   30 +++++++++++++++---------------
- 4 files changed, 38 insertions(+), 21 deletions(-)
+ 2 files changed, 22 insertions(+), 5 deletions(-)
 
-Index: b/.SRCINFO
-===================================================================
---- a/.SRCINFO
-+++ b/.SRCINFO
-@@ -1,7 +1,7 @@
- pkgbase = chezmoi
- 	pkgdesc = Manage your dotfiles across multiple machines
- 	pkgver = 2.74.0
--	pkgrel = 1
-+	pkgrel = 1.0
- 	url = https://www.chezmoi.io/
- 	arch = x86_64
- 	license = MIT
 Index: b/.gitignore
 ===================================================================
 --- /dev/null
@@ -73,44 +58,3 @@ Index: b/PKGBUILD
  }
 +
 +pkgrel+=.0
-Index: b/REUSE.toml
-===================================================================
---- a/REUSE.toml
-+++ b/REUSE.toml
-@@ -2,21 +2,21 @@ version = 1
- 
- [[annotations]]
- path = [
--    "PKGBUILD",
--    "README.md",
--    "keys/**",
--    ".SRCINFO",
--    ".nvchecker.toml",
--    "*.install",
--    "*.sysusers",
--    "*.tmpfiles",
--    "*.logrotate",
--    "*.pam",
--    "*.service",
--    "*.socket",
--    "*.timer",
--    "*.desktop",
--    "*.hook",
-+  "PKGBUILD",
-+  "README.md",
-+  "keys/**",
-+  ".SRCINFO",
-+  ".nvchecker.toml",
-+  "*.install",
-+  "*.sysusers",
-+  "*.tmpfiles",
-+  "*.logrotate",
-+  "*.pam",
-+  "*.service",
-+  "*.socket",
-+  "*.timer",
-+  "*.desktop",
-+  "*.hook",
- ]
- SPDX-FileCopyrightText = "Arch Linux contributors"
- SPDX-License-Identifier = "0BSD"

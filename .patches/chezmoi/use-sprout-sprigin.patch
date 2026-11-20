@@ -5,32 +5,9 @@ Description: Restore sprigin for testing sprout.
 
 Removed in <https://github.com/twpayne/chezmoi/pull/4877>
 ---
- .SRCINFO |    4 +++-
  PKGBUILD |   13 +++++++++----
- 2 files changed, 12 insertions(+), 5 deletions(-)
+ 1 file changed, 9 insertions(+), 4 deletions(-)
 
-Index: b/.SRCINFO
-===================================================================
---- a/.SRCINFO
-+++ b/.SRCINFO
-@@ -1,7 +1,7 @@
- pkgbase = chezmoi
- 	pkgdesc = Manage your dotfiles across multiple machines
- 	pkgver = 2.74.0
--	pkgrel = 1.0
-+	pkgrel = 1.1
- 	url = https://www.chezmoi.io/
- 	arch = x86_64
- 	license = MIT
-@@ -12,6 +12,8 @@ pkgbase = chezmoi
- 	optdepends = git: clone remote dotfiles over ssh
- 	options = !lto
- 	source = chezmoi-2.74.0.tar.gz::https://github.com/twpayne/chezmoi/archive/v2.74.0.tar.gz
-+	source = 38b49b6c70daf0071be98b2ec01b2ab08498e011.patch::https://github.com/twpayne/chezmoi/compare/v2.74.0...38b49b6c70daf0071be98b2ec01b2ab08498e011.patch
- 	sha512sums = 2886e5946df22bc4f49e317dd45a01afed7ba5f26208d9a6afc5afc1c46f4ad63ca2d09d1e6df8b50c9497d31cfc7721e839a2146e2fd9472e789c9bcf9503dd
-+	sha512sums = cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
- 
- pkgname = chezmoi
 Index: b/PKGBUILD
 ===================================================================
 --- a/PKGBUILD
@@ -40,7 +17,7 @@ Index: b/PKGBUILD
  optdepends=('git: clone remote dotfiles over ssh')
  options=('!lto')
 -source=("${pkgname}-${pkgver}.tar.gz::https://github.com/twpayne/chezmoi/archive/v${pkgver}.tar.gz")
--sha512sums=('2886e5946df22bc4f49e317dd45a01afed7ba5f26208d9a6afc5afc1c46f4ad63ca2d09d1e6df8b50c9497d31cfc7721e839a2146e2fd9472e789c9bcf9503dd')
+-sha512sums=('29eba98483d92019e4ae26ccf90a7822271ed86718da9613b9d92daaf2403a7782365e3b2ba65c03f2693fa16775e5e8772b84ec8dd5bc3c4f7f7dba927d0747')
 +_commit=38b49b6c70daf0071be98b2ec01b2ab08498e011
 +source=("${pkgname}-${pkgver}.tar.gz::https://github.com/twpayne/chezmoi/archive/v${pkgver}.tar.gz"
 +        "${_commit}.patch::https://github.com/twpayne/chezmoi/compare/v${pkgver}...${_commit}.patch")
