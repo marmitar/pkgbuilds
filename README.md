@@ -103,7 +103,7 @@ git submodule --quiet foreach '
   ![AUR Maintainer](https://img.shields.io/aur/maintainer/perl-test2-tools-command)
   ![AUR Last Modified](https://img.shields.io/aur/last-modified/perl-test2-tools-command)
   ![AUR License](https://img.shields.io/aur/license/perl-test2-tools-command)
-- `perl-tree-rb-xs 0.21-1` [[AUR](https://aur.archlinux.org/pkgbase/perl-tree-rb-xs)] <br/>
+- `perl-tree-rb-xs 0.22-1` [[AUR](https://aur.archlinux.org/pkgbase/perl-tree-rb-xs)] <br/>
   ![AUR Maintainer](https://img.shields.io/aur/maintainer/perl-tree-rb-xs)
   ![AUR Last Modified](https://img.shields.io/aur/last-modified/perl-tree-rb-xs)
   ![AUR License](https://img.shields.io/aur/license/perl-tree-rb-xs)
@@ -135,7 +135,7 @@ git submodule --quiet foreach '
   ![AUR Maintainer](https://img.shields.io/aur/maintainer/python-speechrecognition)
   ![AUR Last Modified](https://img.shields.io/aur/last-modified/python-speechrecognition)
   ![AUR License](https://img.shields.io/aur/license/python-speechrecognition)
-- `shellcheck-bin-doc 0.11.0-1` [[AUR](https://aur.archlinux.org/pkgbase/shellcheck-bin-doc)] <br/>
+- `shellcheck-bin-doc 0.12.0-1` [[AUR](https://aur.archlinux.org/pkgbase/shellcheck-bin-doc)] <br/>
   ![AUR Maintainer](https://img.shields.io/aur/maintainer/shellcheck-bin-doc)
   ![AUR Last Modified](https://img.shields.io/aur/last-modified/shellcheck-bin-doc)
   ![AUR License](https://img.shields.io/aur/license/shellcheck-bin-doc)
@@ -197,7 +197,7 @@ git submodule --quiet foreach '
 -->
 
 <!-- BEGIN mdsh -->
-- `chezmoi 2.74.1-1` [[upstream](https://gitlab.archlinux.org/archlinux/packaging/packages/chezmoi)]
+- `chezmoi 2.74.2-1` [[upstream](https://gitlab.archlinux.org/archlinux/packaging/packages/chezmoi)]
   ![GitLab Tag](https://img.shields.io/gitlab/v/tag/archlinux%2Fpackaging%2Fpackages%2Fchezmoi?gitlab_url=https%3A%2F%2Fgitlab.archlinux.org)
   1. [`get-latest-version.patch`](.patches/chezmoi/get-latest-version.patch)
   1. [`use-sprout-sprigin.patch`](.patches/chezmoi/use-sprout-sprigin.patch)
