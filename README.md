@@ -27,7 +27,7 @@ git submodule --quiet foreach '
 -->
 
 <!-- BEGIN mdsh -->
-- `alpaca-ai 9.2.5-1` [[AUR](https://aur.archlinux.org/pkgbase/alpaca-ai)] <br/>
+- `alpaca-ai 9.2.5-2` [[AUR](https://aur.archlinux.org/pkgbase/alpaca-ai)] <br/>
   ![AUR Maintainer](https://img.shields.io/aur/maintainer/alpaca-ai)
   ![AUR Last Modified](https://img.shields.io/aur/last-modified/alpaca-ai)
   ![AUR License](https://img.shields.io/aur/license/alpaca-ai)

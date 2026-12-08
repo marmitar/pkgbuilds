@@ -1,4 +1,9 @@
 #!/usr/bin/sh
+set -eu
+cd "$(dirname "${0}")"
+
+mkdir -p cache
+chmod 755 cache
 exec podman run --rm -it \
   -v "${XDG_RUNTIME_DIR}/${WAYLAND_DISPLAY}":/run/w0 \
   -e XDG_RUNTIME_DIR=/run \
@@ -8,7 +13,7 @@ exec podman run --rm -it \
   -v ./cache:/var/cache/pacman/pkg \
   -v /etc/machine-id:/etc/machine-id:ro \
   -v ./pacman.conf:/etc/pacman.conf:ro \
-  -v /var/lib/repo/aur:/var/lib/repo/aur:O \
+  -v /var/cache/aur:/var/cache/aur:O \
   --network=host \
-  docker.io/archlinux/archlinux:latest \
+  quay.io/archlinux/archlinux:base \
   bash -euc 'pacman -Syu --noconfirm alpaca-ai; dbus-run-session -- alpaca'

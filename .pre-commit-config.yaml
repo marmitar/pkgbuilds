@@ -134,4 +134,4 @@ repos:
     hooks:
       - id: reuse
 
-minimum_prek_version: 0.6.0
+minimum_prek_version: 0.6.1
